@@ -47,6 +47,7 @@ export default function SignUpPage() {
               { id: 'USER', label: 'User', icon: User },
               { id: 'STORE', label: 'Store', icon: Store },
               { id: 'DELIVERY', label: 'Rider', icon: Bike },
+              { id: 'ADMIN', label: 'ADMIN', icon: User },
             ].map((r) => (
               <button
                 type="button"

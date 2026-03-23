@@ -7,9 +7,7 @@ import Groq from 'groq-sdk';
 import { z } from 'zod';
 
 // Initialize Groq client
-const groq = new Groq({
-  apiKey: process.env.GROQ_API_KEY,
-});
+const apiKey = process.env.GROQ_API_KEY;
 
 const MedicineItemSchema = z.object({
   name: z.string().describe('The name of the medicine.'),
